@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gift of the Magi</title>
+
+  <!-- Dark Mode بدون چشمک -->
+  <script>
+    if (localStorage.theme === "dark") {
+      document.documentElement.classList.add("dark");
+    }
+  </script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="index.html" class="icon">
+      <i class="fa-solid fa-house"></i>
+    </a>
+
+    <button id="themeToggle" class="icon">
+      <i class="fa-solid fa-circle-half-stroke"></i>
+    </button>
+  </div>
+
+  <!-- Cover -->
+  <div class="cover">
+    <img src="images/cover.jpg" alt="cover">
+
+    <h1>The Gift of the Magi</h1>
+    <p>O. Henry</p>
+
+    <a href="page1.html" class="btn">Start Reading</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

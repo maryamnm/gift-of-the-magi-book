@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page 2</title>
+
+  <script>
+    if (localStorage.theme === "dark") {
+      document.documentElement.classList.add("dark");
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="index.html" class="icon">
+      <i class="fa-solid fa-house"></i>
+    </a>
+
+    <button id="themeToggle" class="icon">
+      <i class="fa-solid fa-circle-half-stroke"></i>
+    </button>
+  </div>
+
+  <!-- Page -->
+  <div class="page">
+
+    <img src="images/page2.jpg" alt="scene">
+
+    <p>
+      There was clearly nothing to do but flop down on the shabby little couch and howl. So Della did it. Which instigates the moral reflection that life is made up of sobs, sniffles, and smiles, with sniffles predominating.
+    </p>
+
+    <!-- Navigation -->
+    <div class="nav">
+      <a href="page1.html">Back</a>
+      <a href="page3.html">Next</a>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

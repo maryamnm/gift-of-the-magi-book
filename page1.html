@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page 1</title>
+
+  <script>
+    if (localStorage.theme === "dark") {
+      document.documentElement.classList.add("dark");
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="index.html" class="icon">
+      <i class="fa-solid fa-house"></i>
+    </a>
+
+    <button id="themeToggle" class="icon">
+      <i class="fa-solid fa-circle-half-stroke"></i>
+    </button>
+  </div>
+
+  <!-- Page -->
+  <div class="page">
+
+    <img src="images/page1.jpg" alt="scene">
+
+    <p>
+      One dollar and eighty-seven cents. That was all. And sixty cents of it was in pennies. Pennies saved one and two at a time by bulldozing the grocer and the vegetable man and the butcher until one’s cheeks burned with the silent imputation of parsimony that such close dealing implied. Three times Della counted it. One dollar and eighty-seven cents. And the next day would be Christmas.
+    </p>
+
+    <!-- Navigation -->
+    <div class="nav">
+      <a href="index.html">Home</a>
+      <a href="page2.html">Next</a>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
